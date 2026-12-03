@@ -234,6 +234,7 @@
 		global_league_rites		=	"ritual event"
 		global_league_allflame	=	"allflame"
 		global_league_umbra		=	"umbra"
+		global_league_conquerors	=	"conquerors"
 		global_league_ssf		=	"ssf"
 		global_league_trade		=	"trade"
 		global_league_ruthless	=	"ruthless"
